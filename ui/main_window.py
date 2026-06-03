@@ -67,7 +67,7 @@ class MainWindow(QMainWindow):
     def _wrap_scroll(self, widget):
         scroll = QScrollArea()
         scroll.setWidgetResizable(True)
-        scroll.setFrameShape(QFrame.Shape.NoShape)
+        scroll.setFrameShape(QFrame.Shape.NoFrame)
         inner = QWidget()
         lay = QVBoxLayout(inner)
         lay.setContentsMargins(2, 8, 2, 8)
