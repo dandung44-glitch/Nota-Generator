@@ -1,0 +1,6 @@
+PyQt6>=6.5.0
+
+# Optional: real thermal printer output (ESC/POS over USB).
+# The app runs fully without it (print falls back to saving an ESC/POS .bin file).
+python-escpos>=3.0
+pyusb>=1.2

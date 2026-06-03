@@ -1,0 +1,56 @@
+{
+  "stores": [
+    {
+      "id": "store_001",
+      "name": "Warung Makan Senen",
+      "type": "restoran",
+      "address": "Jl. Senen Raya No. 45, Jakarta Pusat 10140",
+      "phone": "(021) 123-4567",
+      "logo_ascii": "",
+      "default_width_mm": 80,
+      "default_tax_rate": 10,
+      "style_seed": null,
+      "style_lock": false,
+      "last_style_id": null
+    },
+    {
+      "id": "store_002",
+      "name": "Toko Baju Makmur",
+      "type": "toko_baju",
+      "address": "Jl. Jemari No. 12, Surabaya 60241",
+      "phone": "(031) 456-7890",
+      "logo_ascii": "",
+      "default_width_mm": 80,
+      "default_tax_rate": 10,
+      "style_seed": null,
+      "style_lock": false,
+      "last_style_id": null
+    },
+    {
+      "id": "store_003",
+      "name": "Kopi Senja",
+      "type": "kafe",
+      "address": "Jl. Diponegoro No. 8, Bandung 40115",
+      "phone": "(022) 765-4321",
+      "logo_ascii": "",
+      "default_width_mm": 58,
+      "default_tax_rate": 10,
+      "style_seed": null,
+      "style_lock": false,
+      "last_style_id": null
+    },
+    {
+      "id": "store_004",
+      "name": "Mini Mart 24",
+      "type": "minimarket",
+      "address": "Jl. Sudirman No. 100, Jakarta Selatan 12190",
+      "phone": "",
+      "logo_ascii": "",
+      "default_width_mm": 80,
+      "default_tax_rate": 11,
+      "style_seed": null,
+      "style_lock": false,
+      "last_style_id": null
+    }
+  ]
+}
