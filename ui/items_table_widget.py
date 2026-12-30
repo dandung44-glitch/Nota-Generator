@@ -1,6 +1,6 @@
 """Editable items table widget with live subtotal calculation."""
-from PyQt6.QtCore import Qt, pyqtSignal
-from PyQt6.QtWidgets import (
+from PySide6.QtCore import Qt, Signal
+from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QPushButton, QTableWidget,
     QTableWidgetItem, QHeaderView, QMessageBox,
 )
@@ -13,7 +13,7 @@ HEADERS = ["Nama Item", "Qty", "Harga Satuan", "Diskon %", "Subtotal"]
 
 
 class ItemsTableWidget(QWidget):
-    items_changed = pyqtSignal()
+    items_changed = Signal()
 
     def __init__(self, parent=None):
         super().__init__(parent)

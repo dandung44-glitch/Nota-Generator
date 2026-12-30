@@ -6,7 +6,7 @@ import os
 # Ensure the package root is importable when run directly.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from PyQt6.QtWidgets import QApplication
+from PySide6.QtWidgets import QApplication
 
 from ui.main_window import MainWindow
 from ui.styles import APP_QSS

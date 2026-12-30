@@ -1,5 +1,5 @@
 """Advanced Mode form: custom store config + transaction form."""
-from PyQt6.QtWidgets import (
+from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QFormLayout, QLabel, QLineEdit, QComboBox,
     QPlainTextEdit, QSpinBox, QRadioButton, QButtonGroup, QFrame,
 )

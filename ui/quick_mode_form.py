@@ -1,5 +1,5 @@
 """Quick Mode form: pick a pre-configured store + transaction form."""
-from PyQt6.QtWidgets import (
+from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QComboBox, QFrame,
 )
 
